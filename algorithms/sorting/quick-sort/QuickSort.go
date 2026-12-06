@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 func quickSort(arr []int, low, high int) {
 	if low < high {
 		pivotIndex := partition(arr, low, high)

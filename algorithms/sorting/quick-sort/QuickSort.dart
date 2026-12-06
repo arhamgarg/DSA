@@ -1,5 +1,3 @@
-import 'dart:math';
-
 class Sorting {
   static List<int> QuickSort(List<int> unsortedList, int low, int high) {
     if (low < high) {

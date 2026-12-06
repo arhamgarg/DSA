@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 func insertionSort(arr []int) {
 	n := len(arr)
 

@@ -1,9 +1,5 @@
 package main
 
-import (
-	"fmt"
-)
-
 func add(A, B [][]int) [][]int {
 	n := len(A)
 	C := make([][]int, n)
@@ -14,7 +10,7 @@ func add(A, B [][]int) [][]int {
 			C[i][j] = A[i][j] + B[i][j]
 		}
 	}
-	
+
 	return C
 }
 

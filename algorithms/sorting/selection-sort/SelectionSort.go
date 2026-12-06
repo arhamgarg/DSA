@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 func selectionSort(arr []int) {
 	n := len(arr)
 

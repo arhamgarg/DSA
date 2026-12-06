@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 func bubbleSort(arr []int) {
 	n := len(arr)
 
